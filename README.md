@@ -3,9 +3,9 @@
 Welcome to my personal portfolio repository!  
 This project showcases my **skills, projects, certifications, and experience** as a **Data Analyst** skilled in Power BI, SQL, Excel, Tableau, and Python, with a foundation in **MERN Stack** web development.  
 
-🚀 **Live Portfolio:** [View Here](https://vijaykumarstambhampally.github.io/)  
+🚀 **Live Portfolio:** [View Here](https://vijaykumarstambhampally.github.io/vijay_kumar_portfolio/)  
 💻 **GitHub:** [vijaykumarstambhampally](https://github.com/vijaykumarstambhampally)  
-📫 **Contact Me:** [YOUR_EMAIL@gmail.com](mailto:stambhampally.vijaykumar@gmail.com)
+📫 **Contact Me:** [stambhampally.vijaykumar@gmail.com](mailto:stambhampally.vijaykumar@gmail.com)
 
 ---
 
